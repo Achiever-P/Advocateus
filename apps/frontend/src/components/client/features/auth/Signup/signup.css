@@ -1,0 +1,321 @@
+.signup-container {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    linear-gradient(to right, rgba(26, 54, 93, 0.7), rgba(26, 54, 93, 0.7)),
+    url('/src/assets/images/legal-consultation.jpg') no-repeat center
+      center/cover;
+  padding: 2rem;
+}
+
+.signup-content {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(26, 54, 93, 0.22);
+  padding: 2.5rem;
+  max-width: 540px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1.5px solid #e6eaf3;
+}
+
+.signup-brand {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.signup-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.signup-header h1 {
+  color: var(--primary-dark, #1a365d);
+  margin-bottom: 0.5rem;
+  font-size: 2.1rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.signup-header p {
+  color: var(--text-light, #4a5a6a);
+  font-size: 1.08rem;
+  margin-bottom: 0;
+}
+
+.signup-form {
+  width: 100%;
+  background: transparent;
+  border-radius: 8px;
+  padding: 0;
+  box-shadow: none;
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  position: relative;
+  margin-bottom: 1.2rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 1.2rem;
+  margin-bottom: 1.2rem;
+}
+
+.form-row .form-group {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 500;
+  color: var(--text, #1a365d);
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+}
+
+.input-icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--primary, #1a365d);
+  pointer-events: none;
+  font-size: 1.1rem;
+}
+
+.form-group input[type='text'],
+.form-group input[type='email'],
+.form-group input[type='tel'],
+.form-group input[type='password'] {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: 1.5px solid var(--gray-medium, #cfd8e3);
+  border-radius: 4px;
+  font-size: 1rem;
+  transition:
+    border 0.2s,
+    box-shadow 0.2s;
+  background: #f8fafc;
+  padding-left: 2.5rem;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: var(--primary, #1a365d);
+  box-shadow: 0 0 0 2px rgba(26, 54, 93, 0.08);
+}
+
+.form-group input.error {
+  border-color: var(--error, #e53e3e);
+}
+
+.error-message {
+  color: var(--error, #e53e3e);
+  font-size: 0.88rem;
+  margin-top: 0.2rem;
+}
+
+.global-error {
+  background-color: rgba(229, 62, 62, 0.1);
+  border-left: 3px solid var(--error, #e53e3e);
+  padding: 1rem;
+  margin-bottom: 1.2rem;
+  border-radius: 4px;
+}
+
+.form-group input[type='file'] {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1.5px dashed var(--gray-medium, #cfd8e3);
+  border-radius: 4px;
+  background-color: var(--gray-light, #f1f5fa);
+  cursor: pointer;
+}
+
+.file-preview {
+  margin-top: 1rem;
+  max-width: 200px;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.file-preview img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.file-instructions {
+  font-size: 0.8rem;
+  color: var(--text-lighter, #8a99b3);
+  margin-top: 0.2rem;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.checkbox-group input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--primary, #1a365d);
+  cursor: pointer;
+}
+
+.checkbox-group label {
+  margin-bottom: 0;
+  font-size: 0.97rem;
+  cursor: pointer;
+}
+
+.checkbox-group a {
+  color: var(--secondary, #b85c2b);
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.checkbox-group a:hover {
+  color: var(--secondary-dark, #8b3d1a);
+}
+
+.signup-footer {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.signup-footer p {
+  color: var(--text-light, #4a5a6a);
+  font-size: 1rem;
+}
+
+.signup-footer a {
+  color: var(--secondary, #b85c2b);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signup-footer a:hover {
+  text-decoration: underline;
+}
+
+.btn.btn-primary.btn-full {
+  width: 100%;
+  background: var(--secondary, #b85c2b);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.85rem 0;
+  font-size: 1.08rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  transition: background 0.2s;
+  box-shadow: 0 2px 8px rgba(26, 54, 93, 0.08);
+  cursor: pointer;
+}
+
+.btn.btn-primary.btn-full:hover,
+.btn.btn-primary.btn-full:focus {
+  background: #a04a1e;
+}
+
+.btn.btn-primary.btn-full:disabled {
+  background: var(--gray-medium, #cfd8e3);
+  cursor: not-allowed;
+}
+
+.btn.btn-primary.btn-full.loading {
+  position: relative;
+  color: transparent;
+}
+
+.spinner {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: #fff;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+/* Accessibility improvements */
+.form-group input:focus-visible {
+  outline: 2px solid var(--primary, #1a365d);
+  outline-offset: 2px;
+}
+
+.form-group input[type='file']:focus-visible {
+  outline: 2px solid var(--primary, #1a365d);
+  outline-offset: 2px;
+}
+
+.checkbox-group input[type='checkbox']:focus-visible {
+  outline: 2px solid var(--primary, #1a365d);
+  outline-offset: 2px;
+}
+
+/* Responsive styles */
+@media (max-width: 600px) {
+  .signup-container {
+    padding: 1rem;
+  }
+
+  .signup-content {
+    padding: 1.5rem;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .signup-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .signup-header p {
+    font-size: 1rem;
+  }
+}
+
+/* High contrast mode support */
+@media (forced-colors: active) {
+  .form-group input {
+    border: 2px solid CanvasText;
+  }
+
+  .form-group input.error {
+    border-color: Mark;
+  }
+
+  .error-message {
+    color: Mark;
+  }
+
+  .btn.btn-primary.btn-full {
+    border: 2px solid CanvasText;
+  }
+}

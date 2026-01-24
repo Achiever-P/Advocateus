@@ -1,0 +1,18 @@
+<>
+  <div
+    id="g_id_onload"
+    data-client_id="YOUR_ACTUAL_GOOGLE_CLIENT_ID"
+    data-login_uri="http://localhost:5001/api/v1/auth/google"
+    data-auto_prompt="false"
+  ></div>
+  <div
+    className="g_id_signin"
+    data-type="standard"
+    data-theme="outline"
+    data-size="large"
+    data-text="sign_in_with"
+    data-shape="rectangular"
+    data-logo_alignment="left"
+    data-width="300"
+  ></div>
+</>;

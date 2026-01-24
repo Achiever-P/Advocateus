@@ -1,0 +1,56 @@
+image: docker:24.0
+
+services:
+  - docker:24.0-dind
+
+stages:
+  - build
+
+variables:
+  REGISTRY_URL: $CI_REGISTRY
+  TAG: $CI_COMMIT_SHORT_SHA
+
+before_script:
+  - echo "Logging in to GitLab Container Registry..."
+  - docker login -u "$CI_REGISTRY_USER" -p "$CI_REGISTRY_PASSWORD" $REGISTRY_URL
+
+# Job to build and push the backend Docker image.
+build-backend:
+  stage: build
+  script:
+    - echo "Building backend Docker image..."
+    - cd apps/backend
+
+    # - export IMAGE_NAME="$REGISTRY_URL/$CI_PROJECT_PATH/backend"
+    - export IMAGE_NAME=$(echo "$REGISTRY_URL/$CI_PROJECT_PATH/backend" | tr '[:upper:]' '[:lower:]')
+
+    - docker build -t "$IMAGE_NAME:$TAG" -t "$IMAGE_NAME:latest" .
+    - echo "Pushing backend image to registry..."
+
+    - docker push --all-tags "$IMAGE_NAME"
+  rules:
+    - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
+      changes:
+        - apps/backend/**/*
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+      changes:
+        - apps/backend/**/*
+
+# Job to build and push the frontend Docker image.
+build-frontend:
+  stage: build
+  script:
+    - echo "Building frontend Docker image..."
+    - cd apps/frontend
+    # - export IMAGE_NAME="$REGISTRY_URL/$CI_PROJECT_PATH/frontend"
+    - export IMAGE_NAME=$(echo "$REGISTRY_URL/$CI_PROJECT_PATH/frontend" | tr '[:upper:]' '[:lower:]')
+    - docker build -t "$IMAGE_NAME:$TAG" -t "$IMAGE_NAME:latest" .
+    - echo "Pushing frontend image to registry..."
+    - docker push --all-tags "$IMAGE_NAME"
+  rules:
+    - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
+      changes:
+        - apps/frontend/**/*
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+      changes:
+        - apps/frontend/**/*

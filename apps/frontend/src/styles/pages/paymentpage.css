@@ -1,0 +1,255 @@
+/* Payment Page Styles */
+.payment-page {
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.payment-header {
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+
+.payment-header h2 {
+  color: var(--primary-dark);
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.5rem;
+}
+
+.payment-header h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  border-radius: 2px;
+}
+
+.payment-header p {
+  color: var(--text-light);
+  max-width: 600px;
+  margin: 1rem auto 0;
+}
+
+.payment-container {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 2rem;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.payment-form {
+  padding: 2rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--gray-medium);
+  border-radius: 4px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--primary-light);
+  box-shadow: 0 0 0 3px rgba(44, 79, 124, 0.15);
+}
+
+.card-element {
+  padding: 1rem;
+  border: 1px solid var(--gray-medium);
+  border-radius: 4px;
+  background-color: var(--light);
+  margin-bottom: 1.5rem;
+}
+
+.card-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.payment-summary {
+  background-color: var(--gray-light);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.summary-header {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--gray-medium);
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.8rem;
+  font-size: 0.95rem;
+}
+
+.summary-item.bold {
+  font-weight: 600;
+}
+
+.summary-total {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--gray-medium);
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.lawyer-info {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--gray-medium);
+}
+
+.lawyer-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 1rem;
+  border: 2px solid white;
+  box-shadow: var(--shadow-sm);
+}
+
+.lawyer-details {
+  flex: 1;
+}
+
+.lawyer-name {
+  font-weight: 600;
+  margin: 0;
+  color: var(--primary-dark);
+}
+
+.lawyer-specialty {
+  font-size: 0.85rem;
+  color: var(--text-light);
+}
+
+.payment-actions {
+  margin-top: auto;
+}
+
+.payment-security {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-lighter);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.payment-security svg {
+  color: var(--success);
+}
+
+/* Responsive Styles */
+@media (max-width: 900px) {
+  .payment-container {
+    grid-template-columns: 1fr;
+  }
+
+  .payment-page {
+    padding: 1rem;
+  }
+}
+
+.payment-methods {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.payment-method {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--gray-medium);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.payment-method:hover,
+.payment-method.active {
+  border-color: var(--primary);
+  background-color: rgba(44, 79, 124, 0.05);
+}
+
+.payment-method.active {
+  box-shadow: 0 0 0 2px rgba(44, 79, 124, 0.2);
+}
+
+.payment-method svg {
+  color: var(--primary);
+}
+
+.promo-code {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--gray-medium);
+}
+
+.promo-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.promo-form input {
+  flex: 1;
+}
+
+.promo-form button {
+  padding: 0.8rem 1.2rem;
+}
+
+.receipt-download {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.receipt-download a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--primary);
+  font-size: 0.9rem;
+}
+
+.receipt-download a:hover {
+  color: var(--secondary);
+}

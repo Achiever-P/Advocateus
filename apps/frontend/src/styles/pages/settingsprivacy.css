@@ -1,0 +1,80 @@
+/* Settings & Privacy Page Styles */
+.settings-privacy-page {
+  padding: 2.5rem 1.5rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.settings-privacy-page h1 {
+  font-size: 2.2rem;
+  color: var(--primary-dark);
+  font-family: 'Cormorant Garamond', serif;
+  margin-bottom: 2.2rem;
+}
+
+.settings-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(44, 79, 124, 0.08);
+  padding: 2rem 2rem 1.5rem 2rem;
+  margin-bottom: 2.2rem;
+}
+
+.settings-card h2 {
+  font-size: 1.3rem;
+  color: var(--primary-dark);
+  font-family: 'Cormorant Garamond', serif;
+  margin-bottom: 1.2rem;
+}
+
+.settings-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.2rem;
+}
+
+.settings-row label {
+  font-size: 1.05rem;
+  color: var(--text);
+  margin-bottom: 0.4rem;
+  font-weight: 500;
+}
+
+.settings-row input[type='text'],
+.settings-row input[type='email'],
+.settings-row input[type='password'] {
+  padding: 0.7rem 1rem;
+  border: 1.5px solid var(--gray-medium);
+  border-radius: 4px;
+  font-size: 1rem;
+  background: #f8fafc;
+  transition:
+    border 0.2s,
+    box-shadow 0.2s;
+}
+
+.settings-row input[type='text']:focus,
+.settings-row input[type='email']:focus,
+.settings-row input[type='password']:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(26, 54, 93, 0.08);
+}
+
+.password-form .btn {
+  margin-top: 0.7rem;
+}
+
+.settings-row input[type='checkbox'] {
+  margin-right: 0.7rem;
+  accent-color: var(--primary);
+}
+
+@media (max-width: 700px) {
+  .settings-privacy-page {
+    padding: 1.2rem 0.5rem;
+  }
+  .settings-card {
+    padding: 1.2rem 0.7rem;
+  }
+}

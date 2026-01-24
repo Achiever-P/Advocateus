@@ -1,0 +1,138 @@
+/* Custom styles for InviteEmployee page (use Tailwind for most styling) */
+.invite-employee-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background: #f3f4f6 !important; /* slightly darker for contrast */
+  padding: 2rem 1rem;
+}
+
+.invite-employee-container h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #1a202c;
+}
+
+.invite-employee-container form {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.07);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.invite-employee-container label {
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.25rem;
+}
+
+.invite-employee-container input,
+.invite-employee-container textarea {
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  width: 100%;
+  transition: border 0.2s;
+}
+
+.invite-employee-container input:focus,
+.invite-employee-container textarea:focus {
+  border-color: #2563eb;
+  outline: none;
+}
+
+.invite-employee-container button[type='submit'] {
+  background: #2563eb;
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.75rem 0;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.invite-employee-container button[type='submit']:hover {
+  background: #1d4ed8;
+}
+
+.invite-employee-container .text-green-600 {
+  color: #059669;
+}
+.invite-employee-container .text-red-600 {
+  color: #dc2626;
+}
+
+.pending-invites-table {
+  width: 100%;
+  max-width: 700px;
+  margin: 2rem auto 0 auto;
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.07);
+  overflow-x: auto;
+}
+
+.pending-invites-table th,
+.pending-invites-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.pending-invites-table th {
+  font-weight: 700;
+  background: #f3f4f6;
+}
+
+.pending-invite-card {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.07);
+  padding: 1.5rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border: 1px solid #f3f4f6;
+  margin-bottom: 1rem;
+}
+
+.pending-invitations-card-container {
+  background: #fff;
+  border-radius: 1.25rem;
+  box-shadow: 0 6px 32px rgba(0, 0, 0, 0.12);
+  border: 1.5px solid #e5e7eb;
+  padding: 2rem 1.5rem;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 640px) {
+  .pending-invite-card {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 600px) {
+  .invite-employee-container form,
+  .pending-invites-table {
+    max-width: 100%;
+    padding: 1rem;
+  }
+  .invite-employee-container h2 {
+    font-size: 2rem;
+  }
+}

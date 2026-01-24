@@ -1,0 +1,232 @@
+/* Legal Pages Styling */
+:root {
+  --primary: #1a365d;
+  --primary-light: #2c4f7c;
+  --primary-dark: #0f2942;
+  --secondary: #9c4221;
+  --secondary-light: #c05621;
+  --accent: #d69e2e;
+  --accent-light: #ecc94b;
+  --light: #f7fafc;
+  --dark: #1a202c;
+  --text: #2d3748;
+  --text-light: #4a5568;
+  --text-lighter: #718096;
+  --success: #38a169;
+  --error: #e53e3e;
+  --gray-light: #edf2f7;
+  --gray-medium: #e2e8f0;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 8px 16px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.15);
+  --transition: all 0.3s ease;
+}
+
+.legal-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--gray-light);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* Hero Section - Readability Fix Applied */
+.legal-hero {
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-dark) 100%
+  );
+  color: var(
+    --light
+  ); /* All text within hero section defaults to light color */
+  padding: 4rem 1rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.legal-hero h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: var(--light); /* Explicitly set h1 color to light for best contrast */
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4); /* Optional: Adds subtle shadow to enhance readability */
+}
+
+.legal-hero p {
+  font-size: 1.125rem;
+  opacity: 0.9;
+  margin: 0;
+}
+
+/* Main Content Container */
+.legal-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem 4rem;
+  flex: 1;
+  width: 100%;
+}
+
+.legal-content {
+  background: var(--light);
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow-sm);
+  padding: 2rem;
+}
+
+/* Section Styling */
+.legal-section {
+  margin-bottom: 2.5rem;
+}
+
+.legal-section:last-child {
+  margin-bottom: 0;
+}
+
+.legal-section h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.legal-section h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 1.5rem 0 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.legal-section p {
+  margin-bottom: 1rem;
+  color: var(--text-light);
+}
+
+.legal-section ul,
+.legal-section ol {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.legal-section li {
+  margin-bottom: 0.5rem;
+  color: var(--text-light);
+}
+
+/* Accessibility Features Grid */
+.accessibility-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.feature {
+  background-color: var(--gray-light);
+  border: 1px solid var(--gray-medium);
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.feature:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.feature h3 {
+  margin-top: 0;
+  color: var(--primary);
+}
+
+.feature ul {
+  margin: 0.75rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.feature li {
+  margin-bottom: 0.375rem;
+  font-size: 0.9375rem;
+}
+
+/* Links */
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+a:hover {
+  color: var(--primary-dark);
+  text-decoration: underline;
+}
+
+/* Icons */
+.icon {
+  color: var(--primary);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .legal-hero {
+    padding: 3rem 1rem;
+  }
+
+  .legal-hero h1 {
+    font-size: 2rem;
+  }
+
+  .legal-content {
+    padding: 1.5rem;
+  }
+
+  .legal-section h2 {
+    font-size: 1.375rem;
+  }
+
+  .accessibility-features {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .legal-page {
+    background: white;
+  }
+
+  .legal-hero {
+    background: none;
+    color: black;
+    padding: 1rem 0;
+    border-bottom: 2px solid var(--gray-medium);
+  }
+
+  .legal-container {
+    padding: 1rem 0;
+  }
+
+  .legal-content {
+    box-shadow: none;
+    padding: 0;
+  }
+
+  a {
+    text-decoration: underline;
+  }
+
+  .feature {
+    break-inside: avoid;
+  }
+}

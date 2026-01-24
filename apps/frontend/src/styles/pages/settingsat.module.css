@@ -1,0 +1,1018 @@
+/* Settings Page - Base Styles */
+.settingsPage {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+/* Header Styles */
+.settingsHeader {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 30px 0;
+}
+
+.settingsHeader h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.settingsHeader p {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Sections */
+.settingsSections {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.settingsSection h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #333;
+}
+
+.settingsCard {
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e1e5e9;
+  transition: all 0.3s ease;
+}
+
+.settingsCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.12);
+}
+
+.settingsCard h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form Elements */
+.formGroup {
+  margin-bottom: 24px;
+}
+
+.formGroup label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.formInput,
+.formSelect {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  outline: none;
+  background: white;
+  border: 2px solid #e1e5e9;
+  color: #333;
+}
+
+.formInput:focus,
+.formSelect:focus {
+  border-color: #007aff;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.1);
+}
+
+.formInput::placeholder {
+  color: #999;
+}
+
+/* Time Inputs */
+.timeInputs {
+  display: flex;
+  gap: 20px;
+}
+
+.timeInput {
+  flex: 1;
+}
+
+.timeInput label {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+/* Toggle Switch */
+.toggleOption {
+  margin-bottom: 20px;
+}
+
+.toggleLabel {
+  display: flex;
+  align-items: flex-start;
+  cursor: pointer;
+  user-select: none;
+  gap: 16px;
+}
+
+.toggleSwitch {
+  position: relative;
+  width: 50px;
+  height: 26px;
+  background-color: #e1e5e9;
+  border-radius: 13px;
+  transition: background-color 0.3s ease;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.toggleThumb {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: white;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.toggleThumbActive {
+  transform: translateX(24px);
+}
+
+input:checked + .toggleSwitch {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.toggleContent {
+  flex: 1;
+}
+
+.toggleText {
+  font-weight: 500;
+  font-size: 1rem;
+  color: #333;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.toggleDescription {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* Radio Buttons */
+.radioGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.radioOption {
+  margin-bottom: 8px;
+}
+
+.radioLabel {
+  display: flex;
+  align-items: flex-start;
+  cursor: pointer;
+  gap: 16px;
+}
+
+.radioButton {
+  position: relative;
+  width: 22px;
+  height: 22px;
+  border: 2px solid #e1e5e9;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 2px;
+  transition: all 0.3s ease;
+}
+
+.radioDot {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: none;
+}
+
+input:checked + .radioButton {
+  border-color: #667eea;
+}
+
+input:checked + .radioButton .radioDot {
+  display: block;
+}
+
+.radioContent {
+  flex: 1;
+}
+
+.radioText {
+  font-weight: 500;
+  font-size: 1rem;
+  color: #333;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.radioDescription {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* Section Headers */
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.sectionHeader label {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #333;
+  margin: 0;
+}
+
+/* Buttons - Enhanced Specificity */
+.settingsPage .btn,
+.settingsPage button.btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  text-decoration: none;
+  font-family: inherit;
+  line-height: 1.5;
+}
+
+.settingsPage .btnPrimary,
+.settingsPage button.btnPrimary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+  border: none !important;
+}
+
+.settingsPage .btnPrimary:hover,
+.settingsPage button.btnPrimary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+  background: linear-gradient(135deg, #5a6fd8 0%, #6a4190 100%) !important;
+}
+
+.settingsPage .btnPrimary:disabled,
+.settingsPage button.btnPrimary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  background: linear-gradient(135deg, #a0a0a0 0%, #808080 100%) !important;
+}
+
+.settingsPage .btnSecondary,
+.settingsPage button.btnSecondary {
+  background: #f8f9fa !important;
+  color: #333 !important;
+  border: 2px solid #e1e5e9 !important;
+}
+
+.settingsPage .btnSecondary:hover,
+.settingsPage button.btnSecondary:hover {
+  background: #e9ecef !important;
+  border-color: #d1d5db !important;
+}
+
+.settingsPage .btnText,
+.settingsPage button.btnText {
+  background: transparent !important;
+  color: #007aff !important;
+  padding: 8px 12px;
+  border: none !important;
+}
+
+.settingsPage .btnText:hover,
+.settingsPage button.btnText:hover {
+  background: rgba(0, 122, 255, 0.1) !important;
+  color: #0056b3 !important;
+}
+
+.settingsPage .btnIcon,
+.settingsPage button.btnIcon {
+  padding: 8px;
+  border-radius: 6px;
+  background: transparent !important;
+  color: #666 !important;
+  border: none !important;
+}
+
+.settingsPage .btnIcon:hover,
+.settingsPage button.btnIcon:hover {
+  background: rgba(0, 0, 0, 0.05) !important;
+  color: #333 !important;
+}
+
+.settingsPage .btnDangerText,
+.settingsPage button.btnDangerText {
+  background: transparent !important;
+  color: #dc3545 !important;
+  padding: 8px 12px;
+  border: none !important;
+}
+
+.settingsPage .btnDangerText:hover,
+.settingsPage button.btnDangerText:hover {
+  background: rgba(220, 53, 69, 0.1) !important;
+  color: #c82333 !important;
+}
+
+/* Payment Methods */
+.paymentMethods {
+  margin-top: 20px;
+}
+
+.paymentMethodItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #e1e5e9;
+}
+
+.paymentMethodItem:last-child {
+  border-bottom: none;
+}
+
+.paymentInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.paymentIcon {
+  color: #007aff;
+}
+
+.paymentTitle {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.paymentDetails {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.defaultBadge {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin-left: 12px;
+}
+
+.paymentActions {
+  display: flex;
+  gap: 8px;
+}
+
+/* Security Status */
+.securityStatus {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+  padding: 16px;
+  border-radius: 8px;
+  margin-top: 16px;
+  font-size: 0.95rem;
+  color: #155724;
+}
+
+.statusIcon {
+  color: #28a745;
+}
+
+/* Login History */
+.loginHistory {
+  margin-top: 20px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.loginHistoryItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid #e1e5e9;
+}
+
+.loginHistoryItem:last-child {
+  border-bottom: none;
+}
+
+.loginInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.deviceIcon {
+  color: #007aff;
+}
+
+.deviceName {
+  font-weight: 500;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.deviceDetails {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.currentSessionBadge {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Password Fields */
+.passwordFields {
+  margin-top: 20px;
+  padding: 20px;
+  background: rgba(0, 122, 255, 0.05);
+  border-radius: 8px;
+  border: 1px solid rgba(0, 122, 255, 0.1);
+}
+
+/* Settings Actions */
+.settingsActions {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.saveStatus {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  color: #666;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #e1e5e9;
+  border-top: 2px solid #007aff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Modal Styles */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+}
+
+.modal {
+  background: white;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  animation: modalSlideIn 0.3s ease;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  border-bottom: 1px solid #e1e5e9;
+}
+
+.modalHeader h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.modalBody {
+  padding: 24px;
+}
+
+.modalFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 24px;
+  border-top: 1px solid #e1e5e9;
+}
+
+.formRow {
+  display: flex;
+  gap: 16px;
+}
+
+.formRow .formGroup {
+  flex: 1;
+}
+
+/* Divider */
+.divider {
+  height: 1px;
+  background: #e1e5e9;
+  margin: 24px 0;
+}
+
+/* Utilities */
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .settingsPage {
+    padding: 15px;
+  }
+
+  .settingsHeader h1 {
+    font-size: 2rem;
+  }
+
+  .settingsCard {
+    padding: 20px;
+  }
+
+  .timeInputs {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .paymentMethodItem,
+  .loginHistoryItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .paymentActions {
+    align-self: flex-end;
+  }
+
+  .modal {
+    margin: 20px;
+    width: calc(100% - 40px);
+  }
+
+  .formRow {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .settingsActions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .settingsPage .btn,
+  .settingsPage button.btn {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .settingsHeader h1 {
+    font-size: 1.8rem;
+  }
+
+  .settingsCard {
+    padding: 16px;
+  }
+
+  .modalHeader,
+  .modalBody,
+  .modalFooter {
+    padding: 16px;
+  }
+}
+/* Enhanced Button Styles - Fixed for Billing & Payments */
+
+/* Base button styles with higher specificity */
+.settingsPage .btn,
+.settingsPage button.btn,
+button[class*='btn'],
+.btn,
+button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  text-decoration: none;
+  font-family: inherit;
+  line-height: 1.5;
+  white-space: nowrap;
+  min-height: 40px;
+  box-sizing: border-box;
+}
+
+/* Primary buttons (Add Method, Default badge) */
+.settingsPage .btnPrimary,
+.settingsPage button.btnPrimary,
+button[class*='btnPrimary'],
+.btnPrimary,
+button.primary,
+.primary-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+  border: none !important;
+}
+
+.settingsPage .btnPrimary:hover,
+.settingsPage button.btnPrimary:hover,
+button[class*='btnPrimary']:hover,
+.btnPrimary:hover,
+button.primary:hover,
+.primary-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+  background: linear-gradient(135deg, #5a6fd8 0%, #6a4190 100%) !important;
+}
+
+/* Secondary buttons (Set Default) */
+.settingsPage .btnSecondary,
+.settingsPage button.btnSecondary,
+button[class*='btnSecondary'],
+.btnSecondary,
+button.secondary,
+.secondary-button {
+  background: #f8f9fa !important;
+  color: #333 !important;
+  border: 2px solid #e1e5e9 !important;
+}
+
+.settingsPage .btnSecondary:hover,
+.settingsPage button.btnSecondary:hover,
+button[class*='btnSecondary']:hover,
+.btnSecondary:hover,
+button.secondary:hover,
+.secondary-button:hover {
+  background: #e9ecef !important;
+  border-color: #d1d5db !important;
+  transform: translateY(-1px);
+}
+
+/* Icon buttons (Delete/Remove) */
+.settingsPage .btnIcon,
+.settingsPage button.btnIcon,
+button[class*='btnIcon'],
+.btnIcon,
+button.icon,
+.icon-button {
+  padding: 8px !important;
+  border-radius: 6px;
+  background: transparent !important;
+  color: #666 !important;
+  border: none !important;
+  min-height: 36px;
+  width: 36px;
+}
+
+.settingsPage .btnIcon:hover,
+.settingsPage button.btnIcon:hover,
+button[class*='btnIcon']:hover,
+.btnIcon:hover,
+button.icon:hover,
+.icon-button:hover {
+  background: rgba(0, 0, 0, 0.05) !important;
+  color: #333 !important;
+}
+
+/* Text buttons */
+.settingsPage .btnText,
+.settingsPage button.btnText,
+button[class*='btnText'],
+.btnText,
+button.text,
+.text-button {
+  background: transparent !important;
+  color: #007aff !important;
+  padding: 8px 12px;
+  border: none !important;
+}
+
+.settingsPage .btnText:hover,
+.settingsPage button.btnText:hover,
+button[class*='btnText']:hover,
+.btnText:hover,
+button.text:hover,
+.text-button:hover {
+  background: rgba(0, 122, 255, 0.1) !important;
+  color: #0056b3 !important;
+}
+
+/* Danger/Delete buttons */
+.settingsPage .btnDanger,
+.settingsPage button.btnDanger,
+button[class*='btnDanger'],
+.btnDanger,
+button.danger,
+.danger-button {
+  background: #dc3545 !important;
+  color: white !important;
+  border: none !important;
+}
+
+.settingsPage .btnDanger:hover,
+.settingsPage button.btnDanger:hover,
+button[class*='btnDanger']:hover,
+.btnDanger:hover,
+button.danger:hover,
+.danger-button:hover {
+  background: #c82333 !important;
+  transform: translateY(-1px);
+}
+
+.settingsPage .btnDangerText,
+.settingsPage button.btnDangerText,
+button[class*='btnDangerText'],
+.btnDangerText,
+button.danger-text,
+.danger-text-button {
+  background: transparent !important;
+  color: #dc3545 !important;
+  padding: 8px 12px;
+  border: none !important;
+}
+
+.settingsPage .btnDangerText:hover,
+.settingsPage button.btnDangerText:hover,
+button[class*='btnDangerText']:hover,
+.btnDangerText:hover,
+button.danger-text:hover,
+.danger-text-button:hover {
+  background: rgba(220, 53, 69, 0.1) !important;
+  color: #c82333 !important;
+}
+
+/* Disabled states */
+.settingsPage .btn:disabled,
+.settingsPage button.btn:disabled,
+button[class*='btn']:disabled,
+.btn:disabled,
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.settingsPage .btnPrimary:disabled,
+.settingsPage button.btnPrimary:disabled,
+button[class*='btnPrimary']:disabled,
+.btnPrimary:disabled {
+  background: linear-gradient(135deg, #a0a0a0 0%, #808080 100%) !important;
+}
+
+/* Badge styles (Default badge) */
+.defaultBadge,
+.badge,
+.default-badge {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+  padding: 4px 12px !important;
+  border-radius: 12px !important;
+  font-size: 0.8rem !important;
+  font-weight: 500 !important;
+  margin-left: 12px !important;
+  border: none !important;
+  display: inline-block !important;
+}
+
+/* Payment method specific styles */
+.paymentMethodItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #e1e5e9;
+}
+
+.paymentMethodItem:last-child {
+  border-bottom: none;
+}
+
+.paymentInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.paymentIcon {
+  color: #007aff;
+}
+
+.paymentTitle {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.paymentDetails {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.paymentActions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Specific overrides for common button frameworks */
+.MuiButton-root,
+.ant-btn,
+.btn-primary,
+.btn-secondary,
+.btn-outline,
+.btn-ghost {
+  all: unset;
+}
+
+.MuiButton-root,
+.ant-btn,
+.btn-primary,
+.btn-secondary,
+.btn-outline,
+.btn-ghost {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  text-decoration: none;
+  font-family: inherit;
+  line-height: 1.5;
+  white-space: nowrap;
+  min-height: 40px;
+  box-sizing: border-box;
+}
+
+/* Apply primary styles to common primary button classes */
+.btn-primary,
+.MuiButton-contained,
+.ant-btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover,
+.MuiButton-contained:hover,
+.ant-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+  background: linear-gradient(135deg, #5a6fd8 0%, #6a4190 100%) !important;
+}
+
+/* Apply secondary styles to common secondary button classes */
+.btn-secondary,
+.btn-outline,
+.MuiButton-outlined,
+.ant-btn-default {
+  background: #f8f9fa !important;
+  color: #333 !important;
+  border: 2px solid #e1e5e9 !important;
+}
+
+.btn-secondary:hover,
+.btn-outline:hover,
+.MuiButton-outlined:hover,
+.ant-btn-default:hover {
+  background: #e9ecef !important;
+  border-color: #d1d5db !important;
+  transform: translateY(-1px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .paymentMethodItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .paymentActions {
+    align-self: flex-end;
+  }
+
+  .settingsPage .btn,
+  .settingsPage button.btn,
+  button[class*='btn'],
+  .btn,
+  button {
+    justify-content: center;
+    min-width: 120px;
+  }
+}

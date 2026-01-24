@@ -1,0 +1,13 @@
+# apps/backend/.dockerignore
+
+# Secrets
+.env
+.env.*
+*.env
+
+
+# Git folder
+.git
+
+# Logs
+npm-debug.log

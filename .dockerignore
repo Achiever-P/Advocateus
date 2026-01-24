@@ -1,0 +1,14 @@
+Dependencies: Installed inside the container via npm ci.
+node_modules
+
+Secrets: These should never be in the image.
+.env
+.env.*
+*.env
+
+Git folder and related files
+.git
+.gitignore
+
+Logs
+npm-debug.log

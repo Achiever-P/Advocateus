@@ -1,0 +1,475 @@
+/* Admin Settings Page Styles */
+.settingsPage {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 32px 16px 48px 16px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  color: #222;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
+}
+
+.layoutToggle {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 18px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+}
+
+.tab,
+.activeTab {
+  padding: 12px 20px;
+  border-radius: 8px 8px 0 0;
+  background: #e9e9f7;
+  color: #333;
+  border: none;
+  font-weight: 500;
+  font-size: 1.08rem;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s;
+  outline: none;
+  flex: 1;
+  min-width: 120px;
+  max-width: 200px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.activeTab {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.08);
+}
+
+.tab:focus,
+.activeTab:focus {
+  outline: 2px solid #007aff;
+  outline-offset: 2px;
+}
+
+.tabPanel {
+  background: #fff;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.04);
+  padding: 32px 24px;
+  margin-bottom: 24px;
+}
+
+.sectionBody {
+  margin-bottom: 18px;
+}
+
+.toggleRow {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+.toggleRow label {
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lawyerList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.lawyerRow {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: #f7f7fb;
+  border-radius: 8px;
+  padding: 10px 16px;
+}
+.lawyerName {
+  font-weight: 600;
+  min-width: 110px;
+}
+
+.billingRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.billingRow label {
+  font-weight: 500;
+  min-width: 120px;
+}
+
+.invoiceList {
+  max-height: 140px;
+  overflow-y: auto;
+  border: 1px solid #e1e5e9;
+  border-radius: 8px;
+  background: #f8f9fa;
+  margin-top: 8px;
+}
+.invoiceRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 18px;
+  border-bottom: 1px solid #e1e5e9;
+  font-size: 1rem;
+}
+.invoiceRow:last-child {
+  border-bottom: none;
+}
+.paid {
+  color: #28a745;
+  font-weight: 600;
+}
+.unpaid {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.auditLogTable {
+  border: 1px solid #e1e5e9;
+  border-radius: 8px;
+  background: #f8f9fa;
+  margin-bottom: 18px;
+  max-height: 180px;
+  overflow-y: auto;
+}
+.auditLogHeader,
+.auditLogRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 18px;
+  font-size: 1rem;
+}
+.auditLogHeader {
+  font-weight: 700;
+  background: #e9e9f7;
+  border-bottom: 1px solid #e1e5e9;
+}
+.auditLogRow {
+  border-bottom: 1px solid #e1e5e9;
+}
+.auditLogRow:last-child {
+  border-bottom: none;
+}
+
+.securityRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+.securityRow label {
+  font-weight: 500;
+  min-width: 180px;
+}
+.securityRow textarea {
+  min-width: 260px;
+  max-width: 100%;
+  border-radius: 8px;
+  border: 1.5px solid #e1e5e9;
+  padding: 8px 12px;
+  font-size: 1rem;
+}
+
+.saveRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 18px;
+}
+
+/* Accordion Styles */
+.accordion {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.04);
+  margin-bottom: 24px;
+}
+.accordionSection {
+  border-bottom: 1px solid #e1e5e9;
+}
+.accordionSection:last-child {
+  border-bottom: none;
+}
+.accordionHeader {
+  width: 100%;
+  text-align: left;
+  background: #e9e9f7;
+  color: #333;
+  border: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 16px 24px;
+  cursor: pointer;
+  border-radius: 12px 12px 0 0;
+  transition: background 0.2s;
+  outline: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.accordionHeader:focus {
+  outline: 2px solid #007aff;
+  outline-offset: 2px;
+}
+.accordionHeader[aria-expanded='true'] {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+}
+
+/* Button Styles (copied/enhanced from attorney settings for consistency) */
+.btn,
+button.btn,
+button[class*='btn'],
+.btnPrimary,
+.btnSecondary,
+.btnText,
+.btnIcon,
+.btnDanger,
+.btnDangerText {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  text-decoration: none;
+  font-family: inherit;
+  line-height: 1.5;
+  white-space: nowrap;
+  min-height: 40px;
+  box-sizing: border-box;
+}
+.btnPrimary,
+button.btnPrimary,
+button[class*='btnPrimary'] {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+  border: none !important;
+}
+.btnPrimary:hover,
+button.btnPrimary:hover,
+button[class*='btnPrimary']:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+  background: linear-gradient(135deg, #5a6fd8 0%, #6a4190 100%) !important;
+}
+.btnPrimary:disabled,
+button.btnPrimary:disabled,
+button[class*='btnPrimary']:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none !important;
+  background: linear-gradient(135deg, #a0a0a0 0%, #808080 100%) !important;
+}
+.btnSecondary,
+button.btnSecondary,
+button[class*='btnSecondary'] {
+  background: #f8f9fa !important;
+  color: #333 !important;
+  border: 2px solid #e1e5e9 !important;
+}
+.btnSecondary:hover,
+button.btnSecondary:hover,
+button[class*='btnSecondary']:hover {
+  background: #e9ecef !important;
+  border-color: #d1d5db !important;
+  transform: translateY(-1px);
+}
+.btnText,
+button.btnText,
+button[class*='btnText'] {
+  background: transparent !important;
+  color: #007aff !important;
+  padding: 8px 12px;
+  border: none !important;
+}
+.btnText:hover,
+button.btnText:hover,
+button[class*='btnText']:hover {
+  background: rgba(0, 122, 255, 0.1) !important;
+  color: #0056b3 !important;
+}
+.btnIcon,
+button.btnIcon,
+button[class*='btnIcon'] {
+  padding: 8px !important;
+  border-radius: 6px;
+  background: transparent !important;
+  color: #666 !important;
+  border: none !important;
+  min-height: 36px;
+  width: 36px;
+}
+.btnIcon:hover,
+button.btnIcon:hover,
+button[class*='btnIcon']:hover {
+  background: rgba(0, 0, 0, 0.05) !important;
+  color: #333 !important;
+}
+.btnDanger,
+button.btnDanger,
+button[class*='btnDanger'] {
+  background: #dc3545 !important;
+  color: white !important;
+  border: none !important;
+}
+.btnDanger:hover,
+button.btnDanger:hover,
+button[class*='btnDanger']:hover {
+  background: #c82333 !important;
+  transform: translateY(-1px);
+}
+.btnDangerText,
+button.btnDangerText,
+button[class*='btnDangerText'] {
+  background: transparent !important;
+  color: #dc3545 !important;
+  padding: 8px 12px;
+  border: none !important;
+}
+.btnDangerText:hover,
+button.btnDangerText:hover,
+button[class*='btnDangerText']:hover {
+  background: rgba(220, 53, 69, 0.1) !important;
+  color: #c82333 !important;
+}
+
+/* Large screens - tabs distribute evenly */
+@media (min-width: 1200px) {
+  .tabs {
+    justify-content: space-between;
+    max-width: 800px;
+    margin: 0 auto 24px auto;
+  }
+
+  .tab,
+  .activeTab {
+    flex: 1;
+    max-width: 250px;
+  }
+}
+
+/* Medium screens - tabs with equal spacing */
+@media (min-width: 769px) and (max-width: 1199px) {
+  .tabs {
+    justify-content: space-between;
+    gap: 6px;
+  }
+
+  .tab,
+  .activeTab {
+    flex: 1;
+    min-width: 100px;
+    max-width: 180px;
+    padding: 10px 16px;
+    font-size: 1rem;
+  }
+}
+
+/* Small screens - tabs stack vertically */
+@media (max-width: 768px) {
+  .tabs {
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 20px;
+  }
+
+  .tab,
+  .activeTab {
+    width: 100%;
+    max-width: 100%;
+    min-width: unset;
+    padding: 12px 16px;
+    font-size: 1rem;
+    border-radius: 8px;
+    margin-bottom: 2px;
+  }
+
+  .accordionHeader {
+    padding: 12px 16px;
+    font-size: 1rem;
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+@media (max-width: 900px) {
+  .settingsPage {
+    padding: 12px 2vw 32px 2vw;
+  }
+  .tabPanel,
+  .accordionHeader {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .settingsPage {
+    padding: 2vw 0 24px 0;
+  }
+  .tabPanel,
+  .accordionHeader {
+    padding-left: 2vw;
+    padding-right: 2vw;
+  }
+  .billingRow,
+  .securityRow,
+  .toggleRow,
+  .lawyerRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .saveRow {
+    justify-content: center;
+  }
+
+  .tabs {
+    margin-bottom: 16px;
+  }
+
+  .tab,
+  .activeTab {
+    padding: 10px 12px;
+    font-size: 0.95rem;
+  }
+}
+
+/* Extra small screens - optimize spacing */
+@media (max-width: 480px) {
+  .tabs {
+    gap: 2px;
+    margin-bottom: 12px;
+  }
+
+  .tab,
+  .activeTab {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+}

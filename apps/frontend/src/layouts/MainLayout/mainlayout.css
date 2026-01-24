@@ -1,0 +1,93 @@
+.main-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Theme support */
+.main-layout.dark {
+  background-color: var(--dark);
+  color: var(--light);
+}
+
+.main-layout.dark h1,
+.main-layout.dark h2,
+.main-layout.dark h3,
+.main-layout.dark h4,
+.main-layout.dark h5,
+.main-layout.dark h6 {
+  color: var(--light);
+}
+
+.main-layout.dark a {
+  color: var(--accent-light);
+}
+
+.main-layout.dark a:hover {
+  color: var(--accent);
+}
+
+/* Page transitions */
+.page-transition-enter {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.page-transition-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 300ms,
+    transform 300ms;
+}
+
+.page-transition-exit {
+  opacity: 1;
+}
+
+.page-transition-exit-active {
+  opacity: 0;
+  transition: opacity 300ms;
+}
+
+/* Scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .main-content {
+    padding-bottom: 60px; /* Space for mobile navigation */
+  }
+}
+
+/* Help Desk Button */
+.help-desk-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: var(--primary); /* Match book appointment button color */
+  color: white;
+  /* Apply Book Appointment button styles */
+  display: inline-block;
+  padding: 0.8rem 2rem; /* Match book appointment button padding */
+  border-radius: 4px; /* Match book appointment button border radius */
+  text-decoration: none;
+  text-align: center;
+  transition: var(--transition);
+  font-weight: 500; /* Match book appointment button font weight */
+  cursor: pointer;
+  box-shadow: var(--shadow); /* Match book appointment button shadow */
+  z-index: 1000;
+}
+
+.help-desk-button:hover {
+  background-color: var(
+    --primary-dark
+  ); /* Match book appointment button hover color */
+}

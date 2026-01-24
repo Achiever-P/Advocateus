@@ -1,0 +1,255 @@
+/* Causelist Page Styles */
+.causelist-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.causelist-header {
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.causelist-header h1 {
+  display: inline-block;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.causelist-header h1::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: var(--secondary);
+}
+
+.causelist-filters {
+  background-color: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--gray-medium);
+}
+
+.filters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.filter-group {
+  margin-bottom: 1rem;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.filter-group select,
+.filter-group input {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid var(--gray-medium);
+  border-radius: 4px;
+  font-family: inherit;
+  color: var(--text);
+  transition: var(--transition);
+}
+
+.filter-group select:focus,
+.filter-group input:focus {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(26, 54, 93, 0.2);
+}
+
+.filter-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.clear-filters {
+  background-color: transparent;
+  border: 1px solid var(--gray-medium);
+  color: var(--text);
+}
+
+.clear-filters:hover {
+  background-color: var(--gray-light);
+}
+
+.cases-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.case-card {
+  background-color: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--gray-medium);
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.case-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary-light);
+}
+
+.case-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background-color: var(--primary);
+}
+
+.case-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.case-title {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: var(--primary-dark);
+}
+
+.case-number {
+  font-family: 'Courier New', monospace;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.case-date {
+  color: var(--text-light);
+  font-size: 0.9rem;
+}
+
+.case-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.info-item {
+  margin-bottom: 0.5rem;
+}
+
+.info-label {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-lighter);
+  margin-bottom: 0.2rem;
+}
+
+.info-value {
+  font-weight: 500;
+}
+
+.case-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--gray-light);
+}
+
+.case-actions button {
+  margin-left: 1rem;
+}
+
+.case-status {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-active {
+  background-color: rgba(56, 161, 105, 0.1);
+  color: var(--success);
+}
+
+.status-pending {
+  background-color: rgba(214, 158, 46, 0.1);
+  color: var(--accent);
+}
+
+.status-closed {
+  background-color: rgba(160, 174, 192, 0.1);
+  color: var(--text-lighter);
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 0;
+}
+
+.pagination-button {
+  padding: 0.5rem 1rem;
+  margin: 0 0.3rem;
+  border: 1px solid var(--gray-medium);
+  background: white;
+  color: var(--text);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.pagination-button:hover {
+  background-color: var(--primary-light);
+  color: white;
+}
+
+.pagination-button.active {
+  background-color: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.no-results {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-light);
+}
+
+@media (max-width: 768px) {
+  .cases-list {
+    grid-template-columns: 1fr;
+  }
+
+  .case-info {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-buttons {
+    flex-direction: column;
+  }
+
+  .filter-buttons button {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}

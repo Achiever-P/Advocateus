@@ -1,0 +1,1616 @@
+/* Services Page Styles - Light Mode */
+.services-page {
+  margin: 0 auto;
+  padding: 0;
+  background-color: #ffffff;
+}
+
+/* Hero Section */
+.services-hero {
+  background:
+    linear-gradient(rgba(26, 54, 93, 0.9), rgba(26, 54, 93, 0.85)),
+    url('/src/assets/client assets/images/legal-services-hero.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: white;
+  padding: 9rem 0 9rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.services-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(
+    circle at center,
+    transparent 0%,
+    rgba(26, 54, 93, 0.3) 100%
+  );
+  z-index: 1;
+}
+
+.services-hero::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100px;
+  background: linear-gradient(transparent, rgba(248, 249, 250, 0.3), #f8f9fa);
+  z-index: 2;
+}
+
+.services-hero-content {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 3;
+  animation: fadeInUp 1s ease-out;
+}
+
+.services-hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 2rem;
+  color: white;
+  line-height: 1.2;
+  font-weight: 700;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  letter-spacing: -0.02em;
+}
+
+.services-hero p {
+  font-size: 1.3rem;
+  opacity: 0.95;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Dashboard Page Styles */
+.dashboard-page {
+  padding: 3rem 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #ffffff;
+  min-height: auto;
+  position: relative;
+}
+
+.dashboard-page::before {
+  content: none;
+}
+
+.dashboard-page > * {
+  position: static;
+  z-index: auto;
+}
+
+.dashboard-header {
+  margin-bottom: 3rem;
+  animation: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+@media (min-width: 768px) {
+  .dashboard-header {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+}
+
+.dashboard-header h1 {
+  font-size: 2.5rem;
+  color: var(--primary-dark);
+  margin-bottom: 1rem;
+  font-weight: 700;
+  position: relative;
+  flex-shrink: 0;
+  line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+  .dashboard-header h1 {
+    margin-bottom: 0;
+    margin-right: 0;
+    flex: 0 0 auto;
+    max-width: 40%;
+  }
+}
+
+.dashboard-header h1::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  transform: translateX(0%);
+  width: 80px;
+  height: 3px;
+  background: var(--secondary);
+  border-radius: 0;
+}
+
+@media (min-width: 768px) {
+  .dashboard-header h1::after {
+    left: 0;
+    transform: translateX(0%);
+  }
+}
+
+.dashboard-header p {
+  font-size: 1.2rem;
+  color: var(--text-light);
+  margin: 0 auto;
+  line-height: 1.7;
+  font-weight: 400;
+  max-width: 100%;
+}
+
+@media (min-width: 768px) {
+  .dashboard-header p {
+    margin: 0;
+    text-align: left;
+    max-width: 60%;
+    flex: 1;
+  }
+}
+
+/* Ensure service categories don't interfere with header */
+.service-categories {
+  padding: 2rem 1.5rem;
+  max-width: 1200px;
+  margin: 2rem auto;
+  background: white;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  margin-bottom: 2.5rem;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--gray-medium);
+  clear: both;
+}
+
+.service-categories::before {
+  content: none;
+}
+
+.category-section {
+  margin-bottom: 3rem;
+  animation: none;
+}
+
+.category-section:last-child {
+  margin-bottom: 0;
+}
+
+.category-title {
+  font-size: 2rem;
+  color: var(--primary-dark);
+  margin-bottom: 2rem;
+  padding: 0;
+  border-left: none;
+  font-weight: 700;
+  background: none;
+  border-radius: 0;
+  position: relative;
+  overflow: hidden;
+  transition: none;
+}
+
+.category-title::before {
+  content: none;
+}
+
+.category-title:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-bottom: 0;
+}
+
+/* Service item styles with improved padding and button layout */
+.service-item {
+  background: white;
+  padding: 2rem; /* Increased from 1.5rem for better breathing room */
+  border-radius: 10px;
+  border-left: none;
+  transition: var(--transition);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--gray-medium);
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* Ensure consistent height */
+  min-height: 280px; /* Minimum height for consistency */
+}
+
+.service-item::before {
+  content: none;
+}
+
+.service-item:hover::before {
+  opacity: 0;
+}
+
+.service-item:hover {
+  background: white;
+  border-left-color: var(--gray-medium);
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.service-item h4 {
+  color: var(--primary-dark);
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem; /* Increased from 0.8rem for better spacing */
+  font-weight: 600;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+}
+
+.service-item p {
+  color: var(--text);
+  font-size: 1rem;
+  margin: 0.8rem 0; /* Increased from 0.6rem for better line spacing */
+  line-height: 1.6;
+  position: relative;
+  z-index: 1;
+  transition: color 0.3s ease;
+  padding-left: 0;
+}
+
+.service-item:hover p {
+  color: var(--text);
+}
+
+/* Service item content wrapper for better organization */
+.service-item-content {
+  flex: 1;
+  margin-bottom: 2rem; /* Consistent spacing before buttons */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Button container with proper spacing and alignment */
+.service-item-buttons {
+  display: flex;
+  gap: 1rem; /* Consistent gap between buttons */
+  justify-content: flex-start; /* Align buttons to the left */
+  align-items: center;
+  margin-top: auto; /* Push buttons to bottom of card */
+  flex-wrap: wrap; /* Allow wrapping on smaller screens */
+  padding-top: 0.5rem; /* Small padding above buttons */
+}
+
+/* Individual button styling within service items */
+.service-item .learn-more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem; /* Increased padding for better touch targets */
+  font-size: 0.95rem;
+  min-width: 130px; /* Slightly larger for better proportions */
+  font-weight: 600;
+  border: none;
+  border-radius: 6px; /* Slightly more rounded */
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transition);
+  font-family: inherit;
+  line-height: 1;
+  white-space: nowrap;
+  text-align: center;
+  background-color: var(--secondary);
+  color: white;
+  flex: 1; /* Allow buttons to grow equally */
+  max-width: 150px; /* Prevent buttons from becoming too wide */
+}
+
+.service-item .learn-more:hover {
+  background-color: var(--secondary-light);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.service-item .btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem; /* Increased padding for better touch targets */
+  font-size: 0.95rem;
+  min-width: 130px; /* Slightly larger for better proportions */
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transition);
+  border-radius: 6px; /* Slightly more rounded */
+  font-family: inherit;
+  line-height: 1;
+  white-space: nowrap;
+  text-align: center;
+  background-color: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  box-shadow: none;
+  flex: 1; /* Allow buttons to grow equally */
+  max-width: 150px; /* Prevent buttons from becoming too wide */
+}
+
+.service-item .btn-secondary:hover {
+  background-color: var(--primary);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Remove old button positioning styles */
+.service-item .btn-secondary,
+.service-item .learn-more {
+  margin-top: 0; /* Remove old margin */
+}
+
+.service-item .learn-more {
+  margin-right: 0; /* Remove old margin */
+}
+
+.service-item div:last-child {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0; /* Remove old margin */
+  justify-content: flex-start; /* Align to left */
+}
+
+/* Ensure consistent button spacing in service items */
+.service-item .service-item-buttons {
+  margin-top: auto; /* Push buttons to bottom */
+  padding-top: 1rem; /* Consistent spacing above buttons */
+}
+
+.service-item .service-item-buttons .learn-more,
+.service-item .service-item-buttons .btn-secondary {
+  flex: 1;
+  min-width: 130px;
+  max-width: 150px;
+}
+
+/* Special Sections */
+.highlighted-section {
+  background: none;
+  color: inherit;
+  margin: 3rem auto;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--gray-medium);
+}
+
+.highlighted-section::before {
+  content: none;
+}
+
+.highlighted-section .category-title {
+  color: var(--primary-dark);
+  border-left-color: none;
+  background: none;
+  backdrop-filter: none;
+}
+
+.highlighted-section .service-item {
+  background: white;
+  border-left-color: none;
+  color: inherit;
+  backdrop-filter: none;
+}
+
+.highlighted-section .service-item:hover {
+  background: white;
+  border-left-color: var(--gray-medium);
+  box-shadow: var(--shadow-md);
+}
+
+.highlighted-section .service-item h4 {
+  color: var(--primary-dark);
+}
+
+.highlighted-section .service-item p {
+  color: var(--text);
+}
+
+.highlighted-section .service-item:hover p {
+  color: var(--text);
+}
+
+/* Services Overview Section */
+.services {
+  padding: 3rem 1.5rem;
+  max-width: 1200px;
+  margin: 3rem auto;
+  background: #f8f9fa;
+  border-radius: 0;
+  box-shadow: none;
+  position: relative;
+  overflow: hidden;
+  border: none;
+}
+
+.services::before {
+  content: none;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  animation: none;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  color: var(--primary-dark);
+  margin-bottom: 1rem;
+  font-weight: 700;
+  position: relative;
+}
+
+.section-header h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: var(--secondary);
+  border-radius: 0;
+}
+
+.section-header p {
+  font-size: 1.2rem;
+  color: var(--text-light);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.service-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: var(--transition);
+  border: 1px solid var(--gray-medium);
+  position: relative;
+  animation: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.service-card::before {
+  content: none;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--gray-medium);
+}
+
+.service-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  background: var(--primary);
+  border-radius: 50%;
+  margin: 1.5rem auto 1rem;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.service-icon::before {
+  content: none;
+}
+
+.service-icon svg {
+  font-size: 2rem;
+  color: white;
+  z-index: 2;
+  position: relative;
+  transition: var(--transition);
+}
+
+.service-card:hover .service-icon {
+  transform: none;
+  background: var(--primary-dark);
+}
+
+.service-card:hover .service-icon svg {
+  transform: none;
+}
+
+.service-content {
+  padding: 0 1.5rem 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.service-content h3 {
+  color: var(--primary-dark);
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  line-height: 1.3;
+}
+
+.service-content p {
+  color: var(--text);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  flex: 1;
+}
+
+.learn-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  transition: var(--transition);
+  position: static;
+  overflow: visible;
+  margin-top: 0.5rem;
+}
+
+.learn-more::before {
+  content: none;
+}
+
+.learn-more:hover::before {
+  left: -100%;
+}
+
+.learn-more:hover {
+  color: var(--primary-dark);
+  text-decoration: underline;
+}
+
+.learn-more span {
+  transition: transform 0.3s ease;
+}
+
+.learn-more:hover span {
+  transform: translateX(5px);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 1px solid var(--gray-medium);
+  color: var(--text);
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: var(--transition);
+  font-size: 1rem;
+  font-weight: 500;
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn-secondary:hover {
+  background-color: var(--gray-light);
+  color: var(--text);
+  border-color: var(--gray-light);
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: var(--transition);
+  font-size: 1rem;
+  font-weight: 500;
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.service-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.service-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.service-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.service-card:nth-child(4) {
+  animation-delay: 0.4s;
+}
+.service-card:nth-child(5) {
+  animation-delay: 0.5s;
+}
+.service-card:nth-child(6) {
+  animation-delay: 0.6s;
+}
+.service-card:nth-child(7) {
+  animation-delay: 0.7s;
+}
+.service-card:nth-child(8) {
+  animation-delay: 0.8s;
+}
+.service-card:nth-child(9) {
+  animation-delay: 0.9s;
+}
+.service-card:nth-child(10) {
+  animation-delay: 1s;
+}
+.service-card:nth-child(11) {
+  animation-delay: 1.1s;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .services-hero {
+    padding: 8rem 1.5rem 6rem;
+    background-attachment: scroll;
+  }
+
+  .services-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .services-hero p {
+    font-size: 1.1rem;
+  }
+
+  .dashboard-page {
+    padding: 3rem 1.5rem;
+  }
+
+  .dashboard-header h1 {
+    font-size: 2.2rem;
+  }
+
+  .dashboard-header p {
+    font-size: 1rem;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .service-categories {
+    padding: 2rem 1.5rem;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .category-title {
+    font-size: 1.6rem;
+    padding: 1rem;
+  }
+
+  .service-item {
+    padding: 1.5rem;
+    min-height: 260px;
+  }
+
+  .service-item h4 {
+    font-size: 1.2rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .service-item-content {
+    margin-bottom: 1.5rem;
+  }
+
+  .service-item-buttons {
+    gap: 0.75rem;
+    justify-content: center; /* Center buttons on mobile */
+  }
+
+  .service-item .learn-more,
+  .service-item .btn-secondary {
+    padding: 0.7rem 1.3rem;
+    font-size: 0.9rem;
+    min-width: 120px;
+    max-width: 140px;
+  }
+
+  .services-cta {
+    padding: 3rem 1.5rem;
+  }
+
+  .services-cta h2 {
+    font-size: 2rem;
+  }
+
+  .services-cta p {
+    font-size: 1rem;
+  }
+
+  .section-header h2 {
+    font-size: 2rem;
+  }
+
+  .service-content h3 {
+    font-size: 1.2rem;
+  }
+
+  .service-content p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-hero {
+    padding: 6rem 1rem 4rem;
+  }
+
+  .services-hero h1 {
+    font-size: 2rem;
+  }
+
+  .services-hero p {
+    font-size: 1rem;
+  }
+
+  .dashboard-page {
+    padding: 2rem 1rem;
+  }
+
+  .dashboard-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .service-categories {
+    padding: 1.5rem 1rem;
+  }
+
+  .services {
+    padding: 3rem 1rem;
+  }
+
+  .service-card {
+    margin-bottom: 1rem;
+  }
+
+  .service-icon {
+    width: 60px;
+    height: 60px;
+    margin: 1.5rem auto 1rem;
+  }
+
+  .service-icon svg {
+    font-size: 1.5rem;
+  }
+
+  .service-content {
+    padding: 0 1.5rem 1.5rem;
+  }
+
+  .service-item {
+    padding: 1.25rem;
+    min-height: 240px;
+  }
+
+  .service-item h4 {
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+  }
+
+  .service-item-content {
+    margin-bottom: 1.25rem;
+  }
+
+  .service-item-buttons {
+    flex-direction: column; /* Stack buttons vertically on very small screens */
+    gap: 0.75rem;
+    align-items: stretch; /* Make buttons full width */
+  }
+
+  .service-item .learn-more,
+  .service-item .btn-secondary {
+    padding: 0.75rem 1rem;
+    font-size: 0.9rem;
+    min-width: 100%;
+    max-width: 100%;
+  }
+
+  .category-title {
+    font-size: 1.4rem;
+    padding: 0.8rem;
+  }
+
+  .btn {
+    padding: 0.8rem 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  .btn-large {
+    padding: 1rem 2rem;
+    font-size: 1rem;
+  }
+}
+
+/* High-resolution screens */
+@media (min-width: 1600px) {
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1600px;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  }
+}
+
+/* Print styles */
+@media print {
+  .services-page {
+    background: white !important;
+  }
+
+  .services-hero {
+    background: none !important;
+    color: #000 !important;
+    padding: 2rem !important;
+  }
+
+  .service-card,
+  .service-item {
+    break-inside: avoid;
+    box-shadow: none !important;
+    border: 1px solid #ddd !important;
+  }
+
+  .btn,
+  .learn-more {
+    display: none !important;
+  }
+
+  .service-icon {
+    background: #f0f0f0 !important;
+  }
+
+  .highlighted-section {
+    background: #f8f9fa !important;
+    color: #000 !important;
+  }
+
+  .services-cta {
+    background: #f8f9fa !important;
+    color: #000 !important;
+  }
+}
+
+/* Accessibility improvements */
+.service-item:focus-within,
+.service-card:focus-within {
+  outline: 3px solid #4a90a4;
+  outline-offset: 2px;
+}
+
+.learn-more:focus {
+  outline: 3px solid #4a90a4;
+  outline-offset: 2px;
+}
+
+.btn:focus {
+  outline: 3px solid #4a90a4;
+  outline-offset: 2px;
+}
+
+/* Reduced motion preferences - CONTINUATION */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .services-hero {
+    background-attachment: scroll !important;
+  }
+
+  .service-card,
+  .service-item,
+  .category-section {
+    animation: none !important;
+  }
+
+  .service-icon,
+  .learn-more,
+  .btn {
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* Loading states and skeleton animations */
+.service-skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+  border-radius: 12px;
+  height: 200px;
+}
+
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Enhanced hover states for better interactivity */
+.service-item:hover h4,
+.service-card:hover h3 {
+  color: #2b3856;
+  transition: color 0.3s ease;
+}
+
+.category-title:hover::before {
+  opacity: 0.1;
+}
+
+/* Additional utility classes for light theme consistency */
+.text-primary {
+  color: #1a365d !important;
+}
+
+.text-secondary {
+  color: #4a90a4 !important;
+}
+
+.text-muted {
+  color: #6b7280 !important;
+}
+
+.bg-light {
+  background-color: #f8f9fa !important;
+}
+
+.bg-white {
+  background-color: #ffffff !important;
+}
+
+.border-primary {
+  border-color: #4a90a4 !important;
+}
+
+.border-secondary {
+  border-color: #87ceeb !important;
+}
+
+/* Enhanced focus states for accessibility */
+.service-item:focus,
+.service-card:focus {
+  outline: 3px solid #4a90a4;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px rgba(74, 144, 164, 0.2);
+}
+
+.category-title:focus {
+  outline: 3px solid #2b3856;
+  outline-offset: 2px;
+}
+
+/* Custom scrollbar for webkit browsers */
+.service-categories::-webkit-scrollbar,
+.services::-webkit-scrollbar {
+  width: 8px;
+}
+
+.service-categories::-webkit-scrollbar-track,
+.services::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.service-categories::-webkit-scrollbar-thumb,
+.services::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #4a90a4, #87ceeb);
+  border-radius: 4px;
+}
+
+.service-categories::-webkit-scrollbar-thumb:hover,
+.services::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #357a8a, #4a90a4);
+}
+
+/* Enhanced typography for better readability */
+.service-item p,
+.service-content p {
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.service-item h4,
+.service-content h3 {
+  letter-spacing: -0.01em;
+}
+
+.category-title {
+  letter-spacing: -0.02em;
+}
+
+/* Additional spacing utilities */
+.mb-small {
+  margin-bottom: 1rem !important;
+}
+.mb-medium {
+  margin-bottom: 2rem !important;
+}
+.mb-large {
+  margin-bottom: 3rem !important;
+}
+.mt-small {
+  margin-top: 1rem !important;
+}
+.mt-medium {
+  margin-top: 2rem !important;
+}
+.mt-large {
+  margin-top: 3rem !important;
+}
+
+/* Service Page Button Styles - Matching Hero Section */
+
+/* Base button styles for service page - matching hero buttons */
+.services-page .btn,
+.service-card .btn,
+.service-details .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0rem 0.5rem; /* Make buttons smaller - reduced vertical padding */
+  font-size: 0.8rem; /* Make buttons smaller */
+  min-width: 100px; /* Make buttons smaller */
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transition);
+  box-shadow: var(--shadow-md); /* Same shadow as hero buttons */
+  font-family: inherit;
+  line-height: 1;
+  white-space: nowrap;
+  text-align: center;
+}
+
+/* Primary button (matching hero primary button) */
+.services-page .btn-primary,
+.service-card .btn-primary,
+.service-details .btn-primary {
+  background-color: var(--secondary);
+  color: white;
+}
+
+.services-page .btn-primary:hover,
+.service-card .btn-primary:hover,
+.service-details .btn-primary:hover {
+  background-color: var(--secondary-light);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Secondary button (matching hero secondary button) */
+.services-page .btn-secondary,
+.service-card .btn-secondary,
+.service-details .btn-secondary {
+  background-color: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  box-shadow: none; /* Secondary button in hero has no shadow */
+}
+
+.services-page .btn-secondary:hover,
+.service-card .btn-secondary:hover,
+.service-details .btn-secondary:hover {
+  background-color: var(--primary);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md); /* Add shadow on hover */
+}
+
+/* Outline button variant (if needed) */
+.services-page .btn-outline,
+.service-card .btn-outline,
+.service-details .btn-outline {
+  background-color: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  box-shadow: none;
+}
+
+.services-page .btn-outline:hover,
+.service-card .btn-outline:hover,
+.service-details .btn-outline:hover {
+  background-color: var(--primary);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Button group for service pages (matching hero CTA buttons layout) */
+.service-cta-buttons,
+.service-button-group {
+  display: flex;
+  gap: 1rem; /* Slightly smaller gap than hero (1.5rem) */
+  justify-content: center;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+/* Service card specific button adjustments */
+.service-card .btn {
+  width: 100%;
+  margin-top: auto;
+}
+
+/* Responsive adjustments for service buttons */
+@media (max-width: 768px) {
+  .services-page .btn,
+  .service-card .btn,
+  .service-details .btn {
+    padding: 0.65rem 1.4rem;
+    font-size: 0.95rem;
+    min-width: 120px;
+  }
+
+  .service-cta-buttons,
+  .service-button-group {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .service-card .btn {
+    width: 100%;
+  }
+}
+
+/* Focus states for accessibility */
+.services-page .btn:focus,
+.service-card .btn:focus,
+.service-details .btn:focus {
+  outline: 2px solid var(--primary-light);
+  outline-offset: 2px;
+}
+
+/* Disabled state */
+.services-page .btn:disabled,
+.service-card .btn:disabled,
+.service-details .btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+.services-page .btn:disabled:hover,
+.service-card .btn:disabled:hover,
+.service-details .btn:disabled:hover {
+  background-color: var(--primary);
+  box-shadow: var(--shadow-md);
+}
+/* Enhanced service grid responsiveness */
+@media (min-width: 1200px) and (max-width: 1599px) {
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1200px;
+  }
+}
+
+/* Additional mobile optimizations */
+@media (max-width: 320px) {
+  .services-hero h1 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+  }
+
+  .services-hero p {
+    font-size: 0.95rem;
+  }
+
+  .dashboard-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .category-title {
+    font-size: 1.2rem;
+    padding: 0.7rem;
+  }
+
+  .service-item h4 {
+    font-size: 1.1rem;
+  }
+
+  .service-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .btn {
+    padding: 0.7rem 1.2rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* Enhanced contrast for better accessibility */
+@media (prefers-contrast: high) {
+  .service-item,
+  .service-card {
+    border: 2px solid #2b3856;
+  }
+
+  .service-item p,
+  .service-content p {
+    color: #2d3748;
+  }
+
+  .text-muted {
+    color: #4a5568 !important;
+  }
+
+  .btn-outline {
+    border-width: 3px;
+  }
+
+  .category-title {
+    border-left-width: 8px;
+  }
+}
+
+/* Dark mode media query (for future implementation) */
+@media (prefers-color-scheme: dark) {
+  /* Keep light theme as default - this can be expanded later if needed */
+  .services-page {
+    background-color: #ffffff;
+  }
+}
+
+/* Enhanced performance optimizations */
+.service-card,
+.service-item {
+  will-change: transform;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+.service-icon {
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+/* Additional animation delays for staggered effects */
+.service-item:nth-child(12) {
+  animation-delay: 1.2s;
+}
+.service-item:nth-child(13) {
+  animation-delay: 1.3s;
+}
+.service-item:nth-child(14) {
+  animation-delay: 1.4s;
+}
+.service-item:nth-child(15) {
+  animation-delay: 1.5s;
+}
+
+/* Enhanced grid layouts for edge cases */
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .category-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 900px) and (max-width: 1023px) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Final cleanup and organization */
+.services-page * {
+  box-sizing: border-box;
+}
+
+.services-page img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Ensure proper text selection colors */
+.services-page ::selection {
+  background: rgba(74, 144, 164, 0.2);
+  color: #1a365d;
+}
+
+.services-page ::-moz-selection {
+  background: rgba(74, 144, 164, 0.2);
+  color: #1a365d;
+}
+
+/* -------------------------------------------------------------
+   Responsive Typography & Buttons (Fluid with clamp())
+   These overrides make all text and buttons scale smoothly
+   across screen sizes while remaining scoped to Services page
+-------------------------------------------------------------- */
+
+/* Hero typography */
+.services-page .services-hero h1 {
+  font-size: clamp(2rem, 1.2rem + 2.5vw, 3.5rem);
+}
+
+.services-page .services-hero p {
+  font-size: clamp(1rem, 0.9rem + 0.6vw, 1.3rem);
+}
+
+/* Section headers and descriptions */
+.services-page .dashboard-header h1,
+.services-page .section-header h2 {
+  font-size: clamp(1.8rem, 1.3rem + 1.6vw, 2.6rem);
+  line-height: 1.2;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.services-page .dashboard-header p,
+.services-page .section-header p {
+  font-size: clamp(0.95rem, 0.85rem + 0.5vw, 1.2rem);
+  line-height: 1.6;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+/* Category titles */
+.services-page .category-title {
+  font-size: clamp(1.4rem, 1.1rem + 1vw, 2rem);
+}
+
+/* Cards and items headings */
+.services-page .service-content h3 {
+  font-size: clamp(1.1rem, 1rem + 0.6vw, 1.4rem);
+}
+
+.services-page .service-item h4 {
+  font-size: clamp(1.1rem, 1rem + 0.6vw, 1.4rem);
+}
+
+/* Body copy */
+.services-page .service-item p,
+.services-page .service-content p {
+  font-size: clamp(0.9rem, 0.85rem + 0.4vw, 1rem);
+}
+
+/* Links inside cards */
+.services-page .learn-more {
+  font-size: clamp(0.9rem, 0.85rem + 0.3vw, 1rem);
+}
+
+/* Base button sizing - fluid */
+.services-page .btn,
+.service-card .btn,
+.service-details .btn {
+  font-size: clamp(0.9rem, 0.85rem + 0.3vw, 1rem);
+  padding: clamp(0.5rem, 0.4rem + 0.4vw, 0.75rem)
+    clamp(1rem, 0.8rem + 0.6vw, 1.5rem);
+  min-width: clamp(120px, 90px + 10vw, 180px);
+}
+
+/* Specific buttons within service items */
+.services-page .service-item .learn-more {
+  font-size: clamp(0.9rem, 0.85rem + 0.3vw, 1rem);
+  padding: clamp(0.5rem, 0.45rem + 0.35vw, 0.7rem)
+    clamp(1rem, 0.9rem + 0.5vw, 1.4rem);
+  min-width: clamp(120px, 95px + 8vw, 170px);
+}
+
+.services-page .service-item .btn-secondary {
+  font-size: clamp(0.9rem, 0.85rem + 0.3vw, 1rem);
+  padding: clamp(0.5rem, 0.45rem + 0.35vw, 0.7rem)
+    clamp(1rem, 0.9rem + 0.5vw, 1.4rem);
+  min-width: clamp(120px, 95px + 8vw, 170px);
+}
+
+/* Additional responsive fixes for dashboard header */
+@media (max-width: 767px) {
+  .dashboard-header {
+    margin-bottom: 2rem;
+    padding: 0 1rem;
+  }
+
+  .dashboard-header h1 {
+    margin-bottom: 1rem;
+    text-align: center;
+    width: 100%;
+  }
+
+  .dashboard-header p {
+    text-align: center;
+    margin: 0 auto;
+    max-width: 100%;
+    padding: 0 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-header {
+    margin-bottom: 1.5rem;
+    padding: 0 0.5rem;
+  }
+
+  .dashboard-header h1 {
+    font-size: clamp(1.8rem, 1.5rem + 1vw, 2.2rem);
+    margin-bottom: 0.8rem;
+  }
+
+  .dashboard-header p {
+    font-size: clamp(0.95rem, 0.9rem + 0.3vw, 1.1rem);
+    line-height: 1.6;
+    padding: 0;
+  }
+}
+
+/* Ensure proper spacing between header and service categories */
+.service-categories {
+  margin-top: 2rem;
+  clear: both;
+  position: relative;
+  z-index: 0;
+}
+
+/* Fix for very small screens */
+@media (max-width: 320px) {
+  .dashboard-header {
+    margin-bottom: 1rem;
+  }
+
+  .dashboard-header h1 {
+    font-size: 1.6rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .dashboard-header p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+
+  .service-categories {
+    margin-top: 1rem;
+  }
+}
+
+/* Enhanced service grid layouts for better visual balance */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-bottom: 0;
+  align-items: stretch; /* Ensure all cards have equal height */
+}
+
+/* Specific styling for learn more button */
+.service-item .learn-more {
+  background-color: var(--secondary);
+  color: white;
+  box-shadow: var(--shadow-md);
+}
+
+.service-item .learn-more:hover {
+  background-color: var(--secondary-light);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Specific styling for secondary button */
+.service-item .btn-secondary {
+  background-color: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  box-shadow: none;
+}
+
+.service-item .btn-secondary:hover {
+  background-color: var(--primary);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}

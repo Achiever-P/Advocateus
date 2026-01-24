@@ -1,0 +1,841 @@
+/* Navbar specific button styling to ensure primary color */
+.navbar .btn-primary {
+  background-color: var(--primary) !important;
+  color: white !important;
+}
+
+/* Find Lawyers Page Styles */
+.find-lawyers-container {
+  margin: 2rem auto;
+  padding: 0;
+}
+
+/* Hero Section */
+.find-lawyers-hero {
+  background:
+    linear-gradient(rgba(26, 54, 93, 0.9), rgba(26, 54, 93, 0.85)),
+    url('/src/assets/client assets/images/legal-services-hero.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: white;
+  padding: 9rem 0 9rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.find-lawyers-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(
+    circle at center,
+    transparent 0%,
+    rgba(26, 54, 93, 0.3) 100%
+  );
+  z-index: 1;
+}
+
+.find-lawyers-hero::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100px;
+  background: linear-gradient(transparent, rgba(248, 249, 250, 0.3), #f8f9fa);
+  z-index: 2;
+}
+
+.find-lawyers-hero-content {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 3;
+  animation: fadeInUp 1s ease-out;
+}
+
+.find-lawyers-hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 2rem;
+  color: white;
+  line-height: 1.2;
+  font-weight: 700;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  letter-spacing: -0.02em;
+}
+
+.find-lawyers-hero p {
+  font-size: 1.3rem;
+  opacity: 0.95;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.find-lawyers-header {
+  max-width: 1200px;
+  margin: 0 auto 3rem auto;
+  padding: 0 1.5rem;
+  text-align: center;
+}
+
+.find-lawyers-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--primary-dark);
+  position: relative;
+  padding-bottom: 0.8rem;
+  font-weight: 700;
+}
+
+.find-lawyers-header h1::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  transform: translateX(0%);
+  width: 80px;
+  height: 3px;
+  background: var(--secondary);
+}
+
+.find-lawyers-header p {
+  color: var(--text-light);
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.search-filter-container {
+  margin-bottom: 2.5rem;
+  max-width: 1400px;
+  margin: 0 auto 2.5rem auto;
+  padding: 0;
+  background-color: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: clamp(1rem, 3vw, 1.5rem) clamp(1rem, 4vw, 2rem);
+  margin-bottom: 1rem;
+  border: 1px solid #e2e8f0;
+  transition: var(--transition);
+  gap: clamp(0.75rem, 2vw, 1rem);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.search-bar:focus-within {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(26, 54, 93, 0.2);
+  outline: none;
+}
+
+.search-icon {
+  color: var(--text-lighter);
+  margin-right: 1rem;
+  font-size: 1.2rem;
+}
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  padding: clamp(0.5rem, 2vw, 0.7rem) 0;
+  font-size: clamp(0.9rem, 2.5vw, 1rem);
+  color: var(--text);
+  background: transparent;
+  min-width: 0;
+}
+
+.search-bar input:focus {
+  outline: none;
+}
+
+/* Actions container (Filter + Sort) */
+.search-actions {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.5rem, 2vw, 1rem);
+  flex-shrink: 0;
+}
+
+.filter-toggle {
+  background-color: var(--gray-light);
+  border: 1px solid var(--gray-medium);
+  border-radius: 4px;
+  padding: clamp(0.5rem, 2vw, 0.7rem) clamp(0.75rem, 3vw, 1.5rem);
+  color: var(--text);
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: clamp(0.25rem, 1vw, 0.5rem);
+  transition: var(--transition);
+  height: clamp(36px, 8vw, 42px);
+  font-size: clamp(0.85rem, 2vw, 0.95rem);
+  white-space: nowrap;
+}
+
+.filter-toggle:hover {
+  background-color: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+/* Sort dropdown */
+.sort-by {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.1rem, 0.3vw, 0.2rem);
+  flex-shrink: 0;
+}
+
+.sort-by label {
+  white-space: nowrap;
+  font-weight: 500;
+  color: var(--text);
+  font-size: clamp(0.85rem, 1.6vw, 0.95rem);
+}
+
+.sort-by select {
+  background-color: var(--gray-light);
+  border: 1px solid var(--gray-medium);
+  border-radius: 4px;
+  padding: clamp(0.25rem, 0.8vw, 0.3rem) clamp(0.5rem, 1.5vw, 0.7rem) clamp(0.25rem, 0.8vw, 0.3rem) clamp(0.2rem, 0.8vw, 0.3rem);
+  color: var(--text);
+  font-weight: 500;
+  cursor: pointer;
+  font-size: clamp(0.6rem, 1.2vw, 0.7rem);
+  height: clamp(26px, 4.5vw, 30px);
+  min-width: clamp(50px, 8vw, 70px);
+  transition: var(--transition);
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6,9 12,15 18,9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right clamp(0.2rem, 0.8vw, 0.3rem) center;
+  background-size: 0.5em;
+}
+
+.sort-by select:hover {
+  background-color: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.sort-by select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(26, 54, 93, 0.2);
+}
+
+.filters-panel {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: clamp(1rem, 3vw, 1.5rem) clamp(1rem, 4vw, 2rem);
+  margin-bottom: 1rem;
+  border: 1px solid #e2e8f0;
+  animation: slideDown 0.3s ease-out;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.filters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(230px, 100%), 1fr));
+  gap: clamp(1rem, 3vw, 1.5rem);
+  width: 100%;
+}
+
+.filter-group {
+  margin-bottom: clamp(0.75rem, 2vw, 1rem);
+  width: 100%;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: clamp(0.375rem, 1.5vw, 0.5rem);
+  font-weight: 500;
+  color: var(--text);
+  font-size: clamp(0.85rem, 2vw, 0.95rem);
+}
+
+.filter-group select {
+  width: 100%;
+  padding: clamp(0.6rem, 2vw, 0.8rem);
+  border: 1px solid var(--gray-medium);
+  border-radius: 4px;
+  font-family: inherit;
+  color: var(--text);
+  transition: var(--transition);
+  background-color: white;
+  font-size: clamp(0.85rem, 2vw, 0.95rem);
+  box-sizing: border-box;
+}
+
+.filter-group select:focus {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(26, 54, 93, 0.2);
+}
+
+/* ✅ Add these new styles for Location input */
+.filter-group input[type='text'] {
+  width: 100%;
+  padding: clamp(0.6rem, 2vw, 0.8rem);
+  border: 1px solid var(--gray-medium);
+  border-radius: 4px;
+  font-family: inherit;
+  color: var(--text);
+  transition: var(--transition);
+  background-color: white;
+  font-size: clamp(0.85rem, 2vw, 1rem);
+  box-sizing: border-box;
+}
+
+.filter-group input[type='text']:focus {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(26, 54, 93, 0.2);
+}
+
+.suggestions-dropdown {
+  list-style: none;
+  margin-top: 4px;
+  padding: 0;
+  border: 1px solid var(--gray-medium);
+  border-radius: 4px;
+  background: white;
+  max-height: clamp(120px, 25vw, 180px);
+  overflow-y: auto;
+  position: absolute;
+  width: 100%;
+  z-index: 100;
+  box-shadow: var(--shadow);
+}
+
+.suggestions-dropdown li {
+  padding: clamp(0.6rem, 2vw, 0.8rem);
+  cursor: pointer;
+  font-size: clamp(0.8rem, 2vw, 0.95rem);
+  color: var(--text);
+  transition: background-color 0.2s;
+}
+
+.suggestions-dropdown li:hover {
+  background-color: var(--gray-light);
+}
+
+.filter-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: clamp(0.5rem, 2vw, 1rem);
+  margin-top: clamp(0.75rem, 2vw, 1rem);
+  width: 100%;
+}
+
+.clear-filters {
+  background-color: transparent;
+  border: 1px solid var(--gray-medium);
+  color: var(--text);
+  transition: var(--transition);
+  padding: clamp(0.5rem, 2vw, 0.75rem) clamp(1rem, 3vw, 1.5rem);
+  border-radius: 4px;
+  font-size: clamp(0.85rem, 2vw, 0.95rem);
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.clear-filters:hover {
+  background-color: var(--gray-medium);
+  color: var(--text-dark);
+}
+
+.lawyers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+  max-width: 1200px;
+  margin: 0 auto 3rem auto;
+  padding: 0 1.5rem;
+}
+
+.lawyer-card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  border: 1px solid var(--gray-medium);
+  display: flex;
+  flex-direction: column;
+}
+
+.lawyer-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.lawyer-image-container {
+  height: 180px;
+  overflow: hidden;
+  position: relative;
+}
+
+.lawyer-image {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.5s ease;
+}
+
+.lawyer-card:hover .lawyer-image {
+  transform: scale(1.05);
+}
+
+.lawyer-info {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.lawyer-name {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+  color: var(--primary-dark);
+}
+
+.lawyer-specialization,
+.lawyer-location,
+.lawyer-experience,
+.lawyer-language-btn {
+  display:inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.6rem;
+  color: #193569;
+  background: #e9f0ff;         /* soft light-blue background */
+  border: 1px solid #c5d6f6;
+  cursor: pointer;
+  font: inherit;
+  padding: 0.4rem 0.8rem;
+  border-radius: 2rem;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.lawyer-language-btn:hover {
+ background: #dbe6ff;         /* slightly darker on hover */
+  transform: translateY(-1px);
+}
+
+.lawyer-language-btn .info-icon {
+  font-size: 1.1rem;
+  color: #193569;
+}
+
+
+.info-icon {
+  color: var(--primary);
+  margin-right: 0.8rem;
+  font-size: 0.9rem;
+}
+
+.lawyer-rating {
+  display: flex;
+  align-items: center;
+  margin: 0.8rem 0;
+}
+
+.stars {
+  display: flex;
+  margin-right: 0.5rem;
+}
+
+.star {
+  color: #e2e8f0;
+  margin-right: 0.2rem;
+  font-size: 1rem;
+}
+
+.star.filled {
+  color: var(--secondary);
+}
+
+.rating-number {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.lawyer-rate {
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--gray-medium);
+  margin-top: 1.5rem;
+}
+
+.lawyer-rate .rate {
+  font-size: 1.2rem;
+  color: var(--primary-dark);
+  font-weight: 700;
+}
+
+.lawyer-availability {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: var(--text-light);
+}
+
+.lawyer-availability .availability {
+  font-weight: 600;
+  color: var(--secondary);
+}
+
+.book-btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.8rem 2rem;
+  background-color: var(--primary);
+  color: white;
+  border-radius: 4px;
+  text-decoration: none;
+  text-align: center;
+  transition: var(--transition);
+  font-weight: 500;
+}
+
+.book-btn:hover {
+  background-color: var(--primary-dark);
+}
+
+.lawyer-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+  max-width: 1200px;
+}
+
+.pagination-button {
+  background-color: white;
+  border: 1px solid var(--gray-medium);
+  border-radius: 4px;
+  padding: 0.6rem 1.2rem;
+  color: var(--primary);
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.pagination-button:hover:not(:disabled) {
+  background-color: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.pagination-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background-color: white;
+  color: var(--text-light);
+  border-color: var(--gray-medium);
+}
+
+.pagination-button.active {
+  background-color: var(--primary);
+  color: white;
+  border-color: var(--primary);
+  font-weight: 600;
+}
+
+.loading {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-light);
+  font-size: 1.2rem;
+}
+
+.loading-spinner-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+}
+
+.loading-spinner {
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid var(--primary, #1a365d);
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  animation: spin 1s linear infinite;
+  margin-bottom: 1rem;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.no-results {
+  text-align: center;
+  padding: 4rem 2rem;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  margin: 2rem auto;
+  max-width: 1200px;
+  padding: 0 1.5rem;
+}
+
+.no-results h3 {
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+
+.no-results p {
+  color: var(--text-light);
+  margin-bottom: 1.5rem;
+}
+
+.error {
+  text-align: center;
+  padding: 4rem 2rem;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  margin: 2rem auto;
+  max-width: 1200px;
+  color: var(--text);
+}
+
+.error h3 {
+  color: #d32f2f;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.error p {
+  color: var(--text-light);
+  margin-bottom: 1.5rem;
+}
+
+
+/* Mobile First Responsive Design */
+@media (max-width: 480px) {
+  .search-filter-container {
+    margin: 0 1rem 2.5rem 1rem;
+    padding: 0;
+    background-color: transparent;
+
+  }
+
+  .search-bar {
+    flex-direction: column;
+    align-items: stretch;
+
+    gap: 1rem;
+    padding: 1rem;
+
+    margin-bottom: 1rem;
+  }
+  
+  .search-actions {
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 100%;
+  }
+
+  .filter-toggle,
+  .sort-by {
+    width: 100%;
+  }
+
+  .sort-by {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .sort-by select {
+    width: 100%;
+  }
+  
+  .filters-panel {
+    padding: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .filters-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .filter-buttons {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .filter-buttons button {
+    width: 100%;
+  }
+  
+  .lawyers-grid {
+    grid-template-columns: 1fr;
+    padding: 0 1rem;
+  }
+  
+  .find-lawyers-hero h1 {
+    font-size: 2rem;
+  }
+
+  .find-lawyers-hero p {
+    font-size: 1rem;
+  }
+
+  .lawyer-pagination {
+    flex-wrap: wrap;
+    padding: 0 1rem;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  .search-filter-container {
+    margin: 0 1.5rem 2.5rem 1.5rem;
+    background-color: transparent;
+  }
+  
+  .search-bar {
+    flex-direction: row;
+    align-items: center;
+    padding: 1.25rem 1.5rem;
+  }
+  
+  .search-actions {
+    flex-direction: row;
+    gap: 0.75rem;
+    flex-shrink: 0;
+  }
+  
+  .filters-panel {
+    padding: 1.25rem 1.5rem;
+  }
+  
+  .filters-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.25rem;
+  }
+  
+  .lawyers-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    padding: 0 1.5rem;
+  }
+  
+  .find-lawyers-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .find-lawyers-hero p {
+    font-size: 1.1rem;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .search-filter-container {
+    margin: 0 2rem 2.5rem 2rem;
+    background-color: transparent;
+  }
+  
+  .search-bar {
+    padding: 1.5rem 2rem;
+  }
+  
+  .filters-panel {
+    padding: 1.5rem 2rem;
+  }
+  
+  .filters-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .lawyers-grid {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    padding: 0 2rem;
+  }
+}
+
+@media (min-width: 1025px) {
+  .search-filter-container {
+    margin: 0 auto 2.5rem auto;
+    max-width: 1400px;
+    background-color: transparent;
+  }
+  
+  .search-bar {
+    padding: 1.5rem 2rem;
+  }
+  
+  .filters-panel {
+    padding: 1.5rem 2rem;
+  }
+  
+  .filters-grid {
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .lawyers-grid {
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    padding: 0 2rem;
+  }
+}
